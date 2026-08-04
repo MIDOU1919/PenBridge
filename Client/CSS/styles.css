@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+    background-color: #111827;
+    color: #f9fafb;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 24px 16px;
+}
+hr{
+    width: 50%;
+    margin: 20px auto;
+    height: 3px;
+    border: none;
+    background: linear-gradient(to right, #6b7280, #f9fafb, #6b7280);
+}
+label{
+    font-size: 20px;
+    font-weight: bold;
+    color: #d1d5db;
+}
+h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #ffffff;
+}
+h3{
+    font-size: 30px;
+    font-weight: bold;
+    color: #f3f4f6;
+}
+span{
+    color: #e5e7eb;
+}
