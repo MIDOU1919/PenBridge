@@ -1,5 +1,7 @@
 import pygame
 import state
+import drawing
+
 WIDTH = 1280
 HEIGHT = 720
 PEN_COLOR = (252, 53, 3)
@@ -27,9 +29,17 @@ def run():
 
         x = int(state.latest_packet["x"] * WIDTH)
         y = int(state.latest_packet["y"] * HEIGHT)
-        radius = int(5+state.latest_packet["pressure"]*10)
+        pressure = int(5+state.latest_packet["pressure"]*10)
+        buttons = int(state.latest_packet["buttons"])
 
-        pygame.draw.circle(screen,PEN_COLOR,(x, y),radius)
+        if buttons == 1:
+            drawing.add_point(x, y, pressure)
+
+        else:
+            drawing.finish_stroke()
+
+        pygame.draw.circle(screen,PEN_COLOR,(x, y),pressure)
+        drawing.draw(screen)
 
         pygame.display.flip()
 
