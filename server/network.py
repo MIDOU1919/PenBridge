@@ -13,7 +13,7 @@ async def handle_client(websocket):
             print(state.latest_packet)
 
     except websockets.exceptions.ConnectionClosed:
-        print("Chromebook disconnected")
+        print("Device disconnected")
         state.connected = False
 
 
@@ -22,9 +22,10 @@ async def start_server():
     server = await websockets.serve(handle_client,"0.0.0.0",8765)
 
     print("PenBridge server running")
-    print("Waiting for Chromebook...")
+    print("Waiting for Device...")
 
     await server.wait_closed()
 
 
-asyncio.run(start_server())
+def run():
+    asyncio.run(start_server())

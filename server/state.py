@@ -1,17 +1,8 @@
-latest_packet = {
-    "version": 1,
-    "device": "unknown",
-
-    "type": "unknown",
-
-    "x": 0,
-    "y": 0,
-
-    "pressure": 0,
-
-    "buttons": 0,
-
-    "timestamp": 0
-}
-
-connected = False
+latest_packet = \
+    {
+        "x": 0.5,
+        "y": 0.5,
+        "pressure": 0.0,
+        "buttons": 0,
+        "type": "unknown"
+    }

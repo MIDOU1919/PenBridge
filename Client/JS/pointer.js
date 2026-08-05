@@ -7,8 +7,8 @@ export function getPointerData(event) {
 
         type: event.pointerType,
 
-        x: event.clientX,
-        y: event.clientY,
+        x: event.clientX / window.innerWidth,
+        y: event.clientY / window.innerHeight,
 
         pressure: event.pressure,
 
