@@ -2,6 +2,7 @@ import pygame
 import state
 WIDTH = 1280
 HEIGHT = 720
+PEN_COLOR = (252, 53, 3)
 pygame.init()
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
@@ -26,8 +27,9 @@ def run():
 
         x = int(state.latest_packet["x"] * WIDTH)
         y = int(state.latest_packet["y"] * HEIGHT)
+        radius = int(5+state.latest_packet["pressure"]*10)
 
-        pygame.draw.circle(screen,(0, 200, 255),(x, y),10)
+        pygame.draw.circle(screen,PEN_COLOR,(x, y),radius)
 
         pygame.display.flip()
 
