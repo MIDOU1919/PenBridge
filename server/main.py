@@ -1,9 +1,9 @@
 import threading
-import renderer
+import cursor
 import network
 
 network_thread = threading.Thread(target=network.run,daemon=True)
 
 network_thread.start()
 
-renderer.run()
+cursor.run()
