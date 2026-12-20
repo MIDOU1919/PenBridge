@@ -45,5 +45,9 @@ def run():
 
         clock.tick(60)
 
+        if state.clear_requested:
+            drawing.clear()
+            state.clear_requested = False
+
 
     pygame.quit()

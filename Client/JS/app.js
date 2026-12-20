@@ -10,7 +10,7 @@ network.onDisconnected(() => {
     ui.updateConnectionStatus("Disconnected");
 });
 
-const SERVER_URL = "ws://192.168.1.7:8765";
+const SERVER_URL = "ws://192.168.1.24:8765";
 network.connect(SERVER_URL);
 network.onReconnecting(() => {
     ui.updateConnectionStatus("Reconnecting...");
@@ -56,6 +56,14 @@ document.addEventListener("pointerup", (event) => {
     }
 
 });
+
+
 document.addEventListener("pointercancel", (event) => {
     console.log("POINTER CANCEL", event);
+});
+
+
+document.getElementById("refreshBtn").addEventListener("click", () => {
+    ui.clearCanvas();
+    network.sendPacket({ type: "clear" });
 });

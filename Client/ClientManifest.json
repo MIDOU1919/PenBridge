@@ -1,0 +1,9 @@
+{
+    "name": "PenBridge",
+    "short_name": "PenBridge",
+    "start_url": "PenBridge.html",
+    "display": "fullscreen",
+    "orientation": "landscape",
+    "background_color": "#111827",
+    "theme_color": "#111827"
+}

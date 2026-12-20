@@ -37,3 +37,7 @@ def draw(screen):
         width = int(2 + p2)
 
         pygame.draw.line(screen,(255, 255, 255),(x1, y1),(x2, y2),width)
+
+def clear():
+    strokes.clear()
+    current_stroke.clear()

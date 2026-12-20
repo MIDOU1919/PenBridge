@@ -6,3 +6,4 @@ latest_packet = \
         "buttons": 0,
         "type": "unknown"
     }
+clear_requested = False

@@ -1,45 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <meta name="theme-color" content="#111827" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>PenBridge</title>
-    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="CSS/styles.css" />
     <script type="module" src="JS/app.js" defer></script>
-</head>
-
-<body>
-    <hr>
-    <div>
-        <h1>PenBridge</h1>
+  </head>
+  <body>
+    <div id="status" class="status">
+      <span class="dot"></span>
+      <span id="connectionStatus">Waiting for Stylus</span>
+      <button id="refreshBtn">Refresh</button>
     </div>
-    <div>
-        <h3>Connection Status:<span id="connectionStatus">Waiting for Stylus</span></h3>
-    </div>
-    <hr>
-    <div>
-        <h3>Pointer Type:<span id="pointerType"></span></h3>
-    </div>
-    <hr>
-    <div>
-        <h3>Coordinates: 
-            <label>X:</label>
-            <span id="coordinates">0</span>
-            <label>Y:</label>
-            <span id="coordinatesY">0</span>
-        </h3>
-
-    </div>
-    <hr>
-    <div>
-        <h3>Pressure:<span id="pressure">0.00</span></h3>
-
-    </div>
-    <hr>
-    <div>
-        <h3>Button:<span id="buttonState">0</span></h3>
-    </div>
-    <hr>
-</body>
+    <canvas id="surface"></canvas>
+  </body>
 </html>

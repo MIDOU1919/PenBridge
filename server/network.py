@@ -9,8 +9,11 @@ async def handle_client(websocket):
     state.connected = True
     try:
         async for message in websocket:
-            state.latest_packet.update(json.loads(message))
-            print(state.latest_packet)
+            data = json.loads(message)
+            if data.get("type") == "clear":
+                state.clear_requested = True
+                continue
+            state.latest_packet.update(data)
 
     except websockets.exceptions.ConnectionClosed:
         print("Device disconnected")
